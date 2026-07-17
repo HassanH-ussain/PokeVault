@@ -1,0 +1,6 @@
+@PokeVault.Api_HostAddress = http://localhost:5155
+
+GET {{PokeVault.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

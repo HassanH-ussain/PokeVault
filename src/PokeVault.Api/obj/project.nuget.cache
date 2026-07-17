@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6q3qaEVo8Gc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Hassa\\PokeVault\\src\\PokeVault.Api\\PokeVault.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Hassa\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.14\\microsoft.aspnetcore.openapi.9.0.14.nupkg.sha512",
+    "C:\\Users\\Hassa\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
